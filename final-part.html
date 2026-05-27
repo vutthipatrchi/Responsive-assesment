@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Acme App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-[#F6F6FB] font-sans antialiased">
+    <form
+      class="contact-section m-auto flex w-[60%] max-[1110px]:w-auto flex-col items-center justify-center rounded-3xl bg-white h-[700px] max-[600px]:mx-4 max-[600px]:h-auto max-[600px]:w-[calc(100%-2rem)] max-[600px]:rounded-2xl max-[600px]:px-4 max-[600px]:py-8"
+    >
+      <h1
+        class="mt-10 text-[40px] font-bold text-[#1A1A2C] max-[600px]:mt-4 max-[600px]:text-center max-[600px]:text-2xl"
+      >
+        Get in Touch
+      </h1>
+      <div
+        class="mt-8 flex w-[589px] flex-col gap-5 max-[600px]:mt-6 max-[600px]:w-full"
+      >
+        <div class="flex flex-col gap-1">
+          <label>Name</label>        
+          <input
+            class="w-full rounded-md border border-[#E0E0ED] p-3 hover:border-[#B5A9FF] focus:border-[#5E44FF]"
+            type="text"
+            placeholder="John Doe"
+          />
+        </div>
+        <div class="flex flex-col gap-1">
+          <label>Email</label>
+          <input
+            class="w-full rounded-md border border-[#E0E0ED] p-3 hover:border-[#B5A9FF] focus:border-[#5E44FF]"
+            type="email"
+            placeholder="john@example.com"
+          />
+        </div>
+        <div class="flex flex-col gap-1">
+          <label>Message</label>
+          <textarea
+            class="h-32 w-full resize-none rounded-md border border-[#E0E0ED] p-3 hover:border-[#B5A9FF] focus:border-[#5E44FF]"
+            placeholder="Your message..."
+          ></textarea>
+        </div>
+      </div>
+      <button
+        class="m-6 w-[589px] rounded-2xl bg-[#1A1A2C] px-9 py-3 text-white hover:bg-[#5F5F76] focus:outline-none focus:ring-2 focus:ring-[#5F5F76] focus:ring-offset-2 focus:ring-offset-white max-[600px]:mx-0 max-[600px]:mt-6 max-[600px]:w-full max-[600px]:py-3.5"
+      >
+        Submit
+      </button>
+    </form>
+    <footer
+      class="flex flex-row items-center justify-between p-[55px] pt-10 max-[600px]:flex-col max-[600px]:gap-6 max-[600px]:p-6 max-[600px]:text-center"
+    >
+      <h3 class="max-[600px]:hidden">Acme productivity app ©2024</h3>
+      <ul
+        class="flex flex-row items-center justify-between gap-5 font-bold max-[600px]:flex-wrap max-[600px]:justify-center max-[600px]:gap-4"
+      >
+        <li>FAQ</li>
+        <li>Terms</li>
+        <li>AI Policy</li>
+        <li>Pricing</li>
+      </ul>
+    </footer>
+  </body>
+</html>
